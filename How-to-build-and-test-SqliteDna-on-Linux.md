@@ -19,7 +19,7 @@ dotnet test
 
 TestGenerator, TestSDSIntegration, TestIntegration tests should pass.
 
-## Manually tests in SQLite shell.
+## Manually test in SQLite shell.
 
 ```
 sudo apt install sqlite3
