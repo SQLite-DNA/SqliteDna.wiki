@@ -13,11 +13,13 @@ sudo apt install git
 
 ```
 git clone https://github.com/SQLite-DNA/SqliteDna.git
-cd ~/SqliteDna
+cd ~/SqliteDna/TestCsIntegration
+dotnet test
+cd ~/SqliteDna/TestGenerator
 dotnet test
 ```
 
-TestGenerator, TestSDSIntegration, TestIntegration tests should pass.
+All tests should pass.
 
 ## Manually test in SQLite shell.
 
